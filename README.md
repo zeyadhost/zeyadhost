@@ -4,10 +4,10 @@ check my [website](https://zeyad.is-a.dev)!
 
 ## Current Projects
 
-- **[Verispeed](https://github.com/zeyadhost/verispeed)** — A 3-key macropad with a KiCad PCB and a 3D case
+- **[Verispeed](https://github.com/zeyadhost/verispeed)** —A MIDI controller that works with music programs on a laptop
 - **[PicoGB](https://github.com/zeyadhost/picogb)** — Game Boy and Game Boy Color emulator for the Hack Club Sprig (RP2040)
 - **[Strata](https://github.com/zeyadhost/strata)** — A browser-based mining game (for Ember jam, with [CoolGirlArts](https://coolgirlarts.wixsite.com/coolgirlarts-website))
-- **[HP ProDesk 600 G3 SFF EFI](https://github.com/zeyadhost/hp-prodesk-600-g3-skylake-monterey-opencore)** — OpenCore EFI for installing macOS Monterey on an HP ProDesk 600 G3 SFF with a Skylake CPU and Intel HD 530 graphics
+- **[HP ProDesk 600 G3 SFF EFI](https://github.com/zeyadhost/hp-prodesk-600-g3-skylake-monterey-opencore)** — OpenCore EFI for installing macOS Monterey on an HP ProDesk 600 G3 SFF
 
 <!--
 <a href="https://github.com/kittinan/spotify-github-profile">
