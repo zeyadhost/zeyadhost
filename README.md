@@ -6,6 +6,7 @@ check my [website](https://zeyad.is-a.dev)!
 
 - **[Verispeed](https://github.com/zeyadhost/verispeed)** —A MIDI controller that works with music programs on a laptop
 - **[PicoGB](https://github.com/zeyadhost/picogb)** — Game Boy and Game Boy Color emulator for the Hack Club Sprig (RP2040)
+- **[plistcheck](https://github.com/zeyadhost/plistcheck)** — Checks your OpenCore config.plist against your exact hardware, right in the browser ([try it](https://zeyad.is-a.dev/plistcheck/))
 - **[Strata](https://github.com/zeyadhost/strata)** — A browser-based mining game (for Ember jam, with [CoolGirlArts](https://coolgirlarts.wixsite.com/coolgirlarts-website))
 - **[HP ProDesk 600 G3 SFF EFI](https://github.com/zeyadhost/hp-prodesk-600-g3-skylake-monterey-opencore)** — OpenCore EFI for installing macOS Monterey on an HP ProDesk 600 G3 SFF
 
