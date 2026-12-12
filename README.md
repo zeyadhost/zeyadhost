@@ -4,19 +4,19 @@ check my [website](https://zeyad.is-a.dev)!
 
 ## Current Projects
 
-- **[kui](https://github.com/zeyadhost/kui)** — an x86-64 operating system written from scratch in Rust, with its own desktop, shell and file manager; boot it from [the 28.3 MB ISO](https://kernelui.pages.dev).
-- **[Portal 2 reconstruction](https://github.com/coldsofthardware/portal2-reconstruction)** — rebuilds Portal 2's engine modules from the incomplete source archive so the full campaign, co-op and the PuzzleMaker editor run on Linux and Windows from your own Steam files.
+- **[kui](https://github.com/zeyadhost/kui)** — my x86-64 operating system: a Rust kernel with its own desktop and shell that draws windows from OpenUI descriptions ([download](https://kernelui.pages.dev/)).
+- **[Portal 2 reconstruction](https://github.com/coldsofthardware/portal2-reconstruction)** — rebuilds the Portal 2 engine on Linux and Windows from the incomplete source archive, so the campaign, co-op and the PuzzleMaker editor run from Steam files you own.
 - **[Left 4 Dead 2 reconstruction](https://github.com/coldsofthardware/l4d2-reconstruction)** — an overlay and build scripts that rebuild Left 4 Dead 2 on Windows from the public source tree, with an offline steam_api.dll so menus, maps and a dedicated server run from depots you own, and a Linux OpenGL path in progress.
-- **[cupertab](https://github.com/zeyadhost/cupertab)** — touchHLE compiled to WebAssembly with a small emulated iOS kernel, so an iOS 4.2.1 IPSW you own boots Apple's SpringBoard in a browser tab ([try it](https://cupertab.dino.icu)).
-- **[plistcheck](https://github.com/zeyadhost/plistcheck)** — runs OpenCore's own ocvalidate as WebAssembly against your config.plist and adds the hardware rules it misses, with the file never leaving the browser ([try it](https://zeyad.is-a.dev/plistcheck/)).
-- **[PicoGB](https://github.com/zeyadhost/picogb)** — a Game Boy and Game Boy Color emulator for the Hack Club Sprig, an RP2040 handheld, that loads games from its SD card with no extra hardware.
-- **[Verispeed](https://github.com/zeyadhost/verispeed)** — an ESP32-S3 MIDI controller with 12 piano keys, two knobs and a screen; the board is designed and the firmware sends notes over USB, and the PCB is not fabricated yet.
-- **[latitude-5450-meteor-lake-macos](https://github.com/zeyadhost/latitude-5450-meteor-lake-macos)** — gets Xe graphics working on macOS on a Latitude 5450, with the kernel extension, the port plan and the scripts that build the stack running today.
-- **[HP ProDesk 600 G3 SFF EFI](https://github.com/zeyadhost/hp-prodesk-600-g3-skylake-monterey-opencore)** — an OpenCore EFI for installing macOS Monterey on an HP ProDesk 600 G3 SFF with Skylake HD 530 graphics.
-- **[ios4-uikit](https://github.com/zeyadhost/ios4-uikit)** — a static catalog of every iOS 4.2.1 UIKit control rebuilt in CSS, SVG and JavaScript ([try it](https://zeyad.is-a.dev/ios4-uikit/)).
-- **[microcodex-windows](https://github.com/zeyadhost/microcodex-windows)** — a native Windows port of microcodex that runs shell builtins in process, at 636.5 KiB stripped and 9.62 MiB peak memory.
-- **[microcodex-web](https://github.com/zeyadhost/microcodex-web)** — microcodex in a browser tab, an aarch64 Linux agent in wasm behind a terminal only page.
-- **[kui-website](https://github.com/zeyadhost/kui-website)** — the download page and boot guide for kui, one static HTML page with no build step.
-- **[zeyad.is-a.dev](https://github.com/zeyadhost/zeyadhost.github.io)** — the source of this site, plain HTML, CSS and JavaScript.
-- **[Strata](https://github.com/zeyadhost/strata)** — a browser mining game built with Phaser 3 for a jam, with art by CoolGirlArts.
+- **[cupertab](https://github.com/zeyadhost/cupertab)** — runs early iPhone apps in your browser and boots iOS 4 from firmware you supply ([try it](https://cupertab.dino.icu/)).
+- **[plistcheck](https://github.com/zeyadhost/plistcheck)** — checks your OpenCore config.plist against the hardware and macOS version you pick, with OpenCore's own validator running in the browser ([try it](https://zeyad.is-a.dev/plistcheck/)).
+- **[PicoGB](https://github.com/zeyadhost/picogb)** — lets you play Game Boy and Game Boy Color games on the Hack Club Sprig.
+- **[Verispeed](https://github.com/zeyadhost/verispeed)** — I designed the board and wrote the firmware for a one-octave USB MIDI keyboard, and the PCB is not fabricated yet.
+- **[latitude-5450-meteor-lake-macos](https://github.com/zeyadhost/latitude-5450-meteor-lake-macos)** — gets Metal running on the Dell Latitude 5450's Intel Meteor Lake GPU under macOS.
+- **[HP ProDesk 600 G3 SFF EFI](https://github.com/zeyadhost/hp-prodesk-600-g3-skylake-monterey-opencore)** — configures OpenCore to install macOS Monterey on an HP ProDesk 600 G3 SFF with Intel HD 530 graphics.
+- **[ios4-uikit](https://github.com/zeyadhost/ios4-uikit)** — recreates every iOS 4.2.1 control, from switches to sliders and pickers, in your browser ([try it](https://zeyad.is-a.dev/ios4-uikit/)).
+- **[microcodex-windows](https://github.com/zeyadhost/microcodex-windows)** — my port of the MicroCodex coding agent, which runs on Windows without WSL.
+- **[microcodex-web](https://github.com/zeyadhost/microcodex-web)** — runs the Linux build of MicroCodex in a browser terminal using WebAssembly ([try it](https://zeyad.is-a.dev/microcodex-web/)).
+- **[kui-website](https://github.com/zeyadhost/kui-website)** — the page that shows you how to download kui and boot it in QEMU.
+- **[zeyad.is-a.dev](https://github.com/zeyadhost/zeyadhost.github.io)** — builds my portfolio and blog from a list of projects and Markdown posts.
+- **[Strata](https://github.com/zeyadhost/strata)** — you mine ore and sell it to buy better pickaxes in this browser game, with art by CoolGirlArts.
 - **[dotfiles](https://github.com/zeyadhost/dotfiles)** — nvim, tmux and zsh configs with an install script and a devcontainer.
