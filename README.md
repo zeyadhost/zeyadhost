@@ -18,7 +18,4 @@ check my [website](https://zeyad.is-a.dev)!
 - **[kui-website](https://github.com/zeyadhost/kui-website)** — the download page and boot guide for kui, one static HTML page with no build step.
 - **[zeyad.is-a.dev](https://github.com/zeyadhost/zeyadhost.github.io)** — the source of this site, plain HTML, CSS and JavaScript.
 - **[Strata](https://github.com/zeyadhost/strata)** — a browser mining game built with Phaser 3 for a jam, with art by CoolGirlArts.
-- **[cortex-bot](https://github.com/zeyadhost/cortex-bot)** — a pycord Discord bot with cogs for ping, hashing, file info and an Ask command.
-- **[TerminalDeck](https://github.com/zeyadhost/terminaldeck)** — a launcher driven by an Arduino Uno's two buttons and drawn in a PC terminal, with Morse, Pong, a stopwatch and a clicker.
-- **[adventofcode](https://github.com/zeyadhost/adventofcode)** — one day of Advent of Code so far, in a template that fetches the puzzle input.
 - **[dotfiles](https://github.com/zeyadhost/dotfiles)** — nvim, tmux and zsh configs with an install script and a devcontainer.
