@@ -11,7 +11,7 @@ check my [website](https://zeyad.is-a.dev)!
 - **[plistcheck](https://github.com/zeyadhost/plistcheck)** — checks your OpenCore config.plist against the hardware and macOS version you pick, with OpenCore's own validator running in the browser ([try it](https://zeyad.is-a.dev/plistcheck/)).
 - **[PicoGB](https://github.com/zeyadhost/picogb)** — lets you play Game Boy and Game Boy Color games on the Hack Club Sprig.
 - **[Verispeed](https://github.com/zeyadhost/verispeed)** — I designed the board and wrote the firmware for a one-octave USB MIDI keyboard, and the PCB is not fabricated yet.
-- **[latitude-5450-meteor-lake-macos](https://github.com/zeyadhost/latitude-5450-meteor-lake-macos)** — gets Metal running on the Dell Latitude 5450's Intel Meteor Lake GPU under macOS.
+- **[Latitude 5450 Metal](https://github.com/zeyadhost/latitude-5450-meteor-lake-macos)** — gets Metal running on the Dell Latitude 5450's Intel Meteor Lake GPU under macOS.
 - **[HP ProDesk 600 G3 SFF EFI](https://github.com/zeyadhost/hp-prodesk-600-g3-skylake-monterey-opencore)** — configures OpenCore to install macOS Monterey on an HP ProDesk 600 G3 SFF with Intel HD 530 graphics.
 - **[ios4-uikit](https://github.com/zeyadhost/ios4-uikit)** — recreates every iOS 4.2.1 control, from switches to sliders and pickers, in your browser ([try it](https://zeyad.is-a.dev/ios4-uikit/)).
 - **[microcodex-windows](https://github.com/zeyadhost/microcodex-windows)** — my port of the MicroCodex coding agent, which runs on Windows without WSL.
