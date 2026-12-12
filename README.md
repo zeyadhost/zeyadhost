@@ -6,6 +6,7 @@ check my [website](https://zeyad.is-a.dev)!
 
 - **[kui](https://github.com/zeyadhost/kui)** — an x86-64 operating system written from scratch in Rust, with its own desktop, shell and file manager; boot it from [the 28.3 MB ISO](https://kernelui.pages.dev).
 - **[Portal 2 reconstruction](https://github.com/coldsofthardware/portal2-reconstruction)** — rebuilds Portal 2's engine modules from the incomplete source archive so the full campaign, co-op and the PuzzleMaker editor run on Linux and Windows from your own Steam files.
+- **[Left 4 Dead 2 reconstruction](https://github.com/coldsofthardware/l4d2-reconstruction)** — an overlay and build scripts that rebuild Left 4 Dead 2 on Windows from the public source tree, with an offline steam_api.dll so menus, maps and a dedicated server run from depots you own, and a Linux OpenGL path in progress.
 - **[cupertab](https://github.com/zeyadhost/cupertab)** — touchHLE compiled to WebAssembly with a small emulated iOS kernel, so an iOS 4.2.1 IPSW you own boots Apple's SpringBoard in a browser tab ([try it](https://cupertab.dino.icu)).
 - **[plistcheck](https://github.com/zeyadhost/plistcheck)** — runs OpenCore's own ocvalidate as WebAssembly against your config.plist and adds the hardware rules it misses, with the file never leaving the browser ([try it](https://zeyad.is-a.dev/plistcheck/)).
 - **[PicoGB](https://github.com/zeyadhost/picogb)** — a Game Boy and Game Boy Color emulator for the Hack Club Sprig, an RP2040 handheld, that loads games from its SD card with no extra hardware.
