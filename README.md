@@ -1,22 +1,25 @@
-a developer from egypt who spends more time on the commit message than the code itself.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header/dark.png"><img src="./assets/header/light.png" width="100%" alt="zeyadhost"></picture>
 
-check my [website](https://zeyad.is-a.dev)!
+[my website](https://zeyad.is-a.dev) · [email](mailto:zeyadhost@duck.com)
 
-## Current Projects
+### systems and hardware
 
-- **[kui](https://github.com/zeyadhost/kui)** — my x86-64 operating system: a Rust kernel with its own desktop and shell that draws windows from OpenUI descriptions ([download](https://kernelui.pages.dev/)).
-- **[Portal 2 reconstruction](https://github.com/coldsofthardware/portal2-reconstruction)** — rebuilds the Portal 2 engine on Linux and Windows from the incomplete source archive, so the campaign, co-op and the PuzzleMaker editor run from Steam files you own.
-- **[Left 4 Dead 2 reconstruction](https://github.com/coldsofthardware/l4d2-reconstruction)** — an overlay and build scripts that rebuild Left 4 Dead 2 on Windows from the public source tree, with an offline steam_api.dll so menus, maps and a dedicated server run from depots you own, and a Linux OpenGL path in progress.
-- **[cupertab](https://github.com/zeyadhost/cupertab)** — runs early iPhone apps in your browser and boots iOS 4 from firmware you supply ([try it](https://cupertab.dino.icu/)).
-- **[plistcheck](https://github.com/zeyadhost/plistcheck)** — checks your OpenCore config.plist against the hardware and macOS version you pick, with OpenCore's own validator running in the browser ([try it](https://zeyad.is-a.dev/plistcheck/)).
-- **[PicoGB](https://github.com/zeyadhost/picogb)** — lets you play Game Boy and Game Boy Color games on the Hack Club Sprig.
-- **[Verispeed](https://github.com/zeyadhost/verispeed)** — I designed the board and wrote the firmware for a one-octave USB MIDI keyboard, and the PCB is not fabricated yet.
-- **[Latitude 5450 Metal](https://github.com/zeyadhost/latitude-5450-meteor-lake-macos)** — gets Metal running on the Dell Latitude 5450's Intel Meteor Lake GPU under macOS.
-- **[HP ProDesk 600 G3 SFF EFI](https://github.com/zeyadhost/hp-prodesk-600-g3-skylake-monterey-opencore)** — configures OpenCore to install macOS Monterey on an HP ProDesk 600 G3 SFF with Intel HD 530 graphics.
-- **[ios4-uikit](https://github.com/zeyadhost/ios4-uikit)** — recreates every iOS 4.2.1 control, from switches to sliders and pickers, in your browser ([try it](https://zeyad.is-a.dev/ios4-uikit/)).
-- **[microcodex-windows](https://github.com/zeyadhost/microcodex-windows)** — my port of the MicroCodex coding agent, which runs on Windows without WSL.
-- **[microcodex-web](https://github.com/zeyadhost/microcodex-web)** — runs the Linux build of MicroCodex in a browser terminal using WebAssembly ([try it](https://zeyad.is-a.dev/microcodex-web/)).
-- **[kui-website](https://github.com/zeyadhost/kui-website)** — the page that shows you how to download kui and boot it in QEMU.
-- **[zeyad.is-a.dev](https://github.com/zeyadhost/zeyadhost.github.io)** — builds my portfolio and blog from a list of projects and Markdown posts.
-- **[Strata](https://github.com/zeyadhost/strata)** — you mine ore and sell it to buy better pickaxes in this browser game, with art by CoolGirlArts.
-- **[dotfiles](https://github.com/zeyadhost/dotfiles)** — nvim, tmux and zsh configs with an install script and a devcontainer.
+<a href="https://github.com/zeyadhost/kui"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/kui-dark.png"><img align="left" width="36" height="50" src="./assets/icons/kui-light.png" alt=""></picture><b>kui</b></a><br>my desktop OS, written in Rust.
+
+<a href="https://github.com/zeyadhost/verispeed"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/verispeed-dark.png"><img align="left" width="36" height="50" src="./assets/icons/verispeed-light.png" alt=""></picture><b>Verispeed</b></a><br>a 12-key MIDI keyboard I designed.
+
+### apps and tools
+
+<a href="https://github.com/zeyadhost/cupertab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/cupertab-dark.png"><img align="left" width="36" height="50" src="./assets/icons/cupertab-light.png" alt=""></picture><b>Cupertab</b></a><br>boot iOS 4 in a browser tab.
+
+<a href="https://github.com/zeyadhost/plistcheck"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/plistcheck-dark.png"><img align="left" width="36" height="50" src="./assets/icons/plistcheck-light.png" alt=""></picture><b>plistcheck</b></a><br>spot errors in your OpenCore config.
+
+<a href="https://github.com/zeyadhost/microcodex-windows"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/microcodex-windows-dark.png"><img align="left" width="36" height="50" src="./assets/icons/microcodex-windows-light.png" alt=""></picture><b>MicroCodex Windows</b></a><br>a coding agent for Windows, no WSL.
+
+### games
+
+<a href="https://github.com/coldsofthardware/portal2-reconstruction"><img align="left" width="36" height="50" src="./assets/icons/portal2-reconstruction-dark.png" alt=""><b>Portal 2 reconstruction</b></a><br>play co-op on a rebuilt engine.
+
+<a href="https://github.com/coldsofthardware/l4d2-reconstruction"><img align="left" width="36" height="50" src="./assets/icons/l4d2-reconstruction-dark.png" alt=""><b>Left 4 Dead 2 reconstruction</b></a><br>build the game and its server on Windows.
+
+<a href="https://github.com/zeyadhost/strata"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/strata-dark.png"><img align="left" width="36" height="50" src="./assets/icons/strata-light.png" alt=""></picture><b>Strata</b></a><br>mine ore to buy better pickaxes.
