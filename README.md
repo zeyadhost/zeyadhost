@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header/dark.png"><img src="./assets/header/light.png" width="100%" alt="zeyadhost"></picture>
 
-[my website](https://zeyad.is-a.dev) · [email](mailto:zeyadhost@duck.com)
+[my website](https://zeyad.host) · [email](mailto:me@zeyad.host)
 
 ### systems and hardware
 
